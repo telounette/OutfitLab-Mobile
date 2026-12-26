@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1798290036|8885141605';
+const CACHE_VERSION = '1798294579|182826499';
 /** @type {string} */
 const CACHE_PREFIX = 'OutfitLab-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
